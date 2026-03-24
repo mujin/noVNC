@@ -94,9 +94,21 @@
 
         // See docs/EMBEDDING.md for a list of possible settings.
 
+        defaults['show_dot'] = true;
+        defaults['autoconnect'] = true;
+        defaults['path'] = '';
+
         UI.start({ settings: { defaults: defaults,
                                mandatory: mandatory } });
     </script>
+    <style>
+        #noVNC_control_bar_anchor {
+            display: none !important;
+        }
+        #noVNC_container canvas {
+            cursor: default !important;
+        }
+    </style>
 </head>
 
 <body>
